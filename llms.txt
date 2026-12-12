@@ -1,0 +1,15 @@
+# CoToan – Cờ Toán Việt Nam
+
+> Free bilingual browser game based on the cotoan-v2 research rules. Vietnamese Mathematical Chess was created by Vũ Văn Bảy of Bắc Ninh, Vietnam.
+
+## Play and learn
+- [Tiếng Việt](https://cotoan.github.io/): game, rules, history, sources and FAQs.
+- [English](https://cotoan.github.io/en/): same game and research rules in English.
+
+## Primary references
+- [CoToan repository](https://github.com/nguyenthanhasia/cotoan)
+- [Executable rules specification](https://github.com/nguyenthanhasia/cotoan/blob/61bf6b81a9ee0a74154e0901e9f5f1523b43294e/docs/specification.md)
+- [CoToan research paper](https://arxiv.org/abs/2610.39353)
+
+## Scope
+9 files × 11 ranks, two sides, values 0–9. Default: Red starts, 300 plies, all five arithmetic operations, score comparison at the limit. Zero capture wins first. The browser edition is not an officially certified tournament ruleset. AI strength is not independently rated.
