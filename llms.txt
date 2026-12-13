@@ -17,3 +17,7 @@
 ## AI agents and reproducible evaluation
 - [Agent Lab](https://cotoan.github.io/agents/): API, fixed-node evaluation benchmark, contribution process.
 - [Agent contract](https://github.com/cotoan/cotoan.github.io/blob/main/AGENTS.md): machine-readable snapshots, action IDs, local play and benchmark submissions.
+
+## CoToan Academy
+- [Học Cờ Toán](https://cotoan.github.io/learn/): 12 kỹ năng, bài toán, thế cờ, ôn tập và lưu tiến độ cục bộ.
+- [Learn in English](https://cotoan.github.io/learn/en/): interactive curriculum, placement and adaptive review.
