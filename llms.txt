@@ -13,3 +13,7 @@
 
 ## Scope
 9 files × 11 ranks, two sides, values 0–9. Default: Red starts, 300 plies, all five arithmetic operations, score comparison at the limit. Zero capture wins first. The browser edition is not an officially certified tournament ruleset. AI strength is not independently rated.
+
+## AI agents and reproducible evaluation
+- [Agent Lab](https://cotoan.github.io/agents/): API, fixed-node evaluation benchmark, contribution process.
+- [Agent contract](https://github.com/cotoan/cotoan.github.io/blob/main/AGENTS.md): machine-readable snapshots, action IDs, local play and benchmark submissions.

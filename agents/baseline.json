@@ -1,0 +1,12 @@
+{
+  "material": 100,
+  "capture": 25,
+  "danger": 28,
+  "zeroThreat": 2200,
+  "zeroDanger": 2400,
+  "captureCount": 8,
+  "dangerCount": 9,
+  "mobility": 0.65,
+  "advance": 2,
+  "center": 1.4
+}

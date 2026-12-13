@@ -2,4 +2,5 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://cotoan.github.io/</loc><xhtml:link rel="alternate" hreflang="vi" href="https://cotoan.github.io/"/><xhtml:link rel="alternate" hreflang="en" href="https://cotoan.github.io/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cotoan.github.io/"/></url>
   <url><loc>https://cotoan.github.io/en/</loc><xhtml:link rel="alternate" hreflang="vi" href="https://cotoan.github.io/"/><xhtml:link rel="alternate" hreflang="en" href="https://cotoan.github.io/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://cotoan.github.io/"/></url>
+  <url><loc>https://cotoan.github.io/agents/</loc></url>
 </urlset>
