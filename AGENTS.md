@@ -33,3 +33,7 @@ The smoke profile uses 2 games at 16 plies and 128 nodes per move. The standard 
 4. Maintainers can rerun the candidate using the trusted base-revision harness. Only reviewed submissions may become accepted baselines; no automatic promotion into the browser AI. The public site does not execute submitted code or provide a network game server.
 
 For new search methods, rule conformance, or custom agents, open an issue or separate pull request with tests and a reproducible evaluation. The engine is also usable directly through JavaScript imports. The research reference includes Python, GDL and OpenSpiel representations.
+
+## Tactical regression (browser AI 1.5.1)
+
+Run `node agents/tactical-test.mjs` before submitting changes to the browser search or tactics. The test checks the 6–7 diagonal trap against an independent move-generator oracle, all difficulty levels, expired strategic budgets, color symmetry, 32 operator masks, scoring and horizon cases. `agents/tactics.mjs` and `agents/browser-ai.mjs` expose the same functions embedded in the game pages and their Web Worker. The mandatory root filter detects immediate zero/score-target wins and losses, and unanswerable zero threats that take a further setup move; the remaining search has a one-ply extension at a threatened leaf. This is a bounded tactical screen, not a proof of game-theoretic optimal play. The time budget applies to strategic search after the tactical screen. The fixed-node evaluation benchmark v1 remains unchanged and is distinct from this tactical browser AI.
